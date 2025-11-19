@@ -1,0 +1,476 @@
+[2025-09-06 06:35:13] [INFO] Attempting to send SMS to: +63123456789
+[2025-09-06 06:35:13] [INFO] Message: Welcome Test Student! You have been successfully registered in our attendance system. Student ID: TEST-001. For any queries, contact the school office.
+[2025-09-06 06:35:14] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-09-06 06:35:14] [INFO] Backup notification created for +63123456789
+[2025-09-06 06:35:14] [INFO] Attempting to send SMS to: +63123456789
+[2025-09-06 06:35:14] [INFO] Message: Good morning Test Student! You have successfully checked IN at 07:30:15 on 2025-01-15. Have a great day!
+[2025-09-06 06:35:15] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-09-06 06:35:15] [INFO] Backup notification created for +63123456789
+[2025-09-06 06:35:15] [INFO] Attempting to send SMS to: +63123456789
+[2025-09-06 06:35:15] [INFO] Message: Good afternoon Test Student! You have successfully checked OUT at 16:45:30 on 2025-01-15. Stay safe!
+[2025-09-06 06:35:15] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-09-06 06:35:16] [INFO] Backup notification created for +63123456789
+[2025-09-06 06:35:16] [INFO] Attempting to send SMS to: +63123456789
+[2025-09-06 06:35:16] [INFO] Message: Happy Birthday Test Student! 🎉 Wishing you a wonderful day filled with joy and happiness!
+[2025-09-06 06:35:16] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-09-06 06:35:16] [INFO] Backup notification created for +63123456789
+[2025-09-06 06:35:16] [INFO] Attempting to send SMS to: +63123456789
+[2025-09-06 06:35:16] [INFO] Message: This is a test SMS from your RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-09-06 06:35:16] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-09-06 06:35:16] [INFO] Backup notification created for +63123456789
+[2025-09-06 06:36:50] [INFO] Attempting to send SMS to: +63123456789
+[2025-09-06 06:36:50] [INFO] Message: Hello! This is a test SMS from your RFID Attendance System. If you receive this, SMS notifications are working!
+[2025-09-06 06:36:51] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-09-06 06:36:51] [INFO] Backup notification created for +63123456789
+[2025-09-06 06:39:44] [INFO] Attempting to send SMS to: +63123456789
+[2025-09-06 06:39:44] [INFO] Message: Hello! This is a test notification from your RFID Attendance System. The system is working correctly!
+[2025-09-06 06:39:45] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-09-06 06:39:45] [INFO] Backup notification created for +63123456789
+[2025-09-06 06:39:45] [INFO] SMS notification created for 09123456789: Hello! This is a test notification from your RFID Attendance System. The system is working correctly!
+[2025-09-06 06:41:41] [INFO] Attempting to send SMS to: +63123456789
+[2025-09-06 06:41:41] [INFO] Message: Hello! This is a test notification from your RFID Attendance System. The system is working correctly!
+[2025-09-06 06:41:42] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-09-06 06:41:42] [INFO] Backup notification created for +63123456789
+[2025-09-06 06:41:42] [INFO] SMS notification created for 09123456789: Hello! This is a test notification from your RFID Attendance System. The system is working correctly!
+[2025-09-06 12:42:06] [INFO] Attempting to send SMS to: +63362411357
+[2025-09-06 12:42:06] [INFO] Message: Welcome cariaso mark! You have been successfully registered in our attendance system. Student ID: 231-0834-6. For any queries, contact the school office.
+[2025-09-06 12:42:07] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-09-06 12:42:07] [INFO] Backup notification created for +63362411357
+[2025-09-06 12:42:07] [INFO] SMS notification created for 09362411357: Welcome cariaso mark! You have been successfully registered in our attendance system. Student ID: 231-0834-6. For any queries, contact the school office.
+[2025-09-06 12:42:31] [INFO] Attempting to send SMS to: +63362411357
+[2025-09-06 12:42:31] [INFO] Message: Good morning mark, cariaso nicolas! You have successfully checked IN at 12:42:31 on 2025-09-06. Have a great day!
+[2025-09-06 12:42:31] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-09-06 12:42:31] [INFO] Backup notification created for +63362411357
+[2025-09-06 12:42:31] [INFO] SMS notification created for 09362411357: Good morning mark, cariaso nicolas! You have successfully checked IN at 12:42:31 on 2025-09-06. Have a great day!
+[2025-09-06 12:46:27] [INFO] Attempting to send SMS to: +63362411357
+[2025-09-06 12:46:27] [INFO] Message: Good afternoon mark, cariaso nicolas! You have successfully checked OUT at 12:46:27 on 2025-09-06. Stay safe!
+[2025-09-06 12:46:28] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-09-06 12:46:28] [INFO] Backup notification created for +63362411357
+[2025-09-06 12:46:28] [INFO] SMS notification created for 09362411357: Good afternoon mark, cariaso nicolas! You have successfully checked OUT at 12:46:27 on 2025-09-06. Stay safe!
+[2025-09-06 08:44:50] [ERROR] Brevo failed with HTTP code: 401
+[2025-09-06 08:51:11] [ERROR] Brevo failed with HTTP code: 402
+[2025-09-06 08:53:38] [ERROR] Brevo failed with HTTP code: 402
+[2025-09-06 08:53:57] [ERROR] Brevo failed with HTTP code: 402
+[2025-09-06 08:54:00] [ERROR] Brevo failed with HTTP code: 402
+[2025-09-06 08:54:10] [ERROR] Brevo failed with HTTP code: 402
+[2025-09-06 09:02:18] [ERROR] Brevo failed with HTTP code: 402
+[2025-09-06 09:02:18] [INFO] Attempting to send SMS to: +63123456789
+[2025-09-06 09:02:18] [INFO] Message: Test message from your RFID system. If you receive this, SMS is working!
+[2025-09-06 09:02:19] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-09-06 09:02:19] [INFO] Backup notification created for +63123456789
+[2025-09-06 09:02:19] [INFO] SMS notification created for 09123456789: Test message from your RFID system. If you receive this, SMS is working!
+[2025-09-06 09:02:19] [INFO] SMS notification created for 09123456789: Test notification file from your RFID system. This creates a file with the message that would have been sent via SMS.
+[2025-09-06 09:02:20] [ERROR] Brevo failed with HTTP code: 402
+[2025-09-06 09:02:20] [INFO] Attempting to send SMS to: +63123456789
+[2025-09-06 09:02:20] [INFO] Message: Welcome Test Student! You have been successfully registered in our attendance system. Student ID: TEST-001. For any queries, contact the school office.
+[2025-09-06 09:02:20] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-09-06 09:02:20] [INFO] Backup notification created for +63123456789
+[2025-09-06 09:02:20] [INFO] SMS notification created for 09123456789: Welcome Test Student! You have been successfully registered in our attendance system. Student ID: TEST-001. For any queries, contact the school office.
+[2025-09-06 09:02:21] [ERROR] Brevo failed with HTTP code: 402
+[2025-09-06 09:02:21] [INFO] Attempting to send SMS to: +63123456789
+[2025-09-06 09:02:21] [INFO] Message: Good morning Test Student! You have successfully checked IN at 07:30:15 on 2025-01-15. Have a great day!
+[2025-09-06 09:02:21] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-09-06 09:02:21] [INFO] Backup notification created for +63123456789
+[2025-09-06 09:02:21] [INFO] SMS notification created for 09123456789: Good morning Test Student! You have successfully checked IN at 07:30:15 on 2025-01-15. Have a great day!
+[2025-09-06 09:04:58] [ERROR] Brevo failed with HTTP code: 402
+[2025-09-06 09:04:58] [INFO] Attempting to send SMS to: +63123456789
+[2025-09-06 09:04:58] [INFO] Message: Hello! This is a test SMS from your RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-09-06 09:04:58] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-09-06 09:04:58] [INFO] Backup notification created for +63123456789
+[2025-09-06 09:04:58] [INFO] SMS notification created for 09123456789: Hello! This is a test SMS from your RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-09-06 09:05:03] [ERROR] Brevo failed with HTTP code: 402
+[2025-09-06 09:05:03] [INFO] Attempting to send SMS to: +63123456789
+[2025-09-06 09:05:03] [INFO] Message: This is a second test SMS. Your RFID attendance system SMS notifications are working perfectly!
+[2025-09-06 09:05:03] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-09-06 09:05:03] [INFO] Backup notification created for +63123456789
+[2025-09-06 09:05:03] [INFO] SMS notification created for 09123456789: This is a second test SMS. Your RFID attendance system SMS notifications are working perfectly!
+[2025-09-06 15:06:39] [ERROR] Brevo failed with HTTP code: 402
+[2025-09-06 15:06:39] [INFO] Attempting to send SMS to: +63362411357
+[2025-09-06 15:06:39] [INFO] Message: Welcome cariaso mark! You have been successfully registered in our attendance system. Student ID: 231-0834-6. For any queries, contact the school office.
+[2025-09-06 15:06:39] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-09-06 15:06:39] [INFO] Backup notification created for +63362411357
+[2025-09-06 15:06:39] [INFO] SMS notification created for 09362411357: Welcome cariaso mark! You have been successfully registered in our attendance system. Student ID: 231-0834-6. For any queries, contact the school office.
+[2025-09-06 15:06:56] [ERROR] Brevo failed with HTTP code: 402
+[2025-09-06 15:06:56] [INFO] Attempting to send SMS to: +63362411357
+[2025-09-06 15:06:56] [INFO] Message: Good morning mark, cariaso nicolas! You have successfully checked IN at 15:06:55 on 2025-09-06. Have a great day!
+[2025-09-06 15:06:57] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-09-06 15:06:57] [INFO] Backup notification created for +63362411357
+[2025-09-06 15:06:57] [INFO] SMS notification created for 09362411357: Good morning mark, cariaso nicolas! You have successfully checked IN at 15:06:55 on 2025-09-06. Have a great day!
+[2025-09-06 15:08:01] [ERROR] Brevo failed with HTTP code: 402
+[2025-09-06 15:08:01] [INFO] Attempting to send SMS to: +63362411357
+[2025-09-06 15:08:01] [INFO] Message: Good afternoon mark, cariaso nicolas! You have successfully checked OUT at 15:07:52 on 2025-09-06. Stay safe!
+[2025-09-06 15:08:01] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-09-06 15:08:01] [INFO] Backup notification created for +63362411357
+[2025-09-06 15:08:01] [INFO] SMS notification created for 09362411357: Good afternoon mark, cariaso nicolas! You have successfully checked OUT at 15:07:52 on 2025-09-06. Stay safe!
+[2025-09-06 15:08:03] [ERROR] Brevo failed with HTTP code: 402
+[2025-09-06 15:08:03] [INFO] Attempting to send SMS to: +63362411357
+[2025-09-06 15:08:03] [INFO] Message: Good morning mark, cariaso nicolas! You have successfully checked IN at 15:08:02 on 2025-09-06. Have a great day!
+[2025-09-06 15:08:04] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-09-06 15:08:04] [INFO] Backup notification created for +63362411357
+[2025-09-06 15:08:04] [INFO] SMS notification created for 09362411357: Good morning mark, cariaso nicolas! You have successfully checked IN at 15:08:02 on 2025-09-06. Have a great day!
+[2025-09-06 09:19:50] [ERROR] Semaphore failed with HTTP code: 403
+[2025-09-06 09:20:43] [ERROR] Semaphore failed with HTTP code: 403
+[2025-09-06 10:39:43] [ERROR] Twilio failed with HTTP code: 400
+[2025-09-06 10:40:52] [ERROR] Twilio failed with HTTP code: 400
+[2025-09-06 10:41:13] [ERROR] Twilio failed with HTTP code: 400
+[2025-09-06 10:41:43] [INFO] Original phone: 09391391629, Formatted: +63391391629
+[2025-09-06 10:41:44] [ERROR] Twilio failed with HTTP code: 400
+[2025-09-06 10:51:27] [INFO] Original phone: +18568562650, Formatted: +18568562650
+[2025-09-06 10:51:28] [ERROR] Twilio failed with HTTP code: 400
+[2025-09-06 10:52:45] [INFO] Original phone: +18568562650, Formatted: +18568562650
+[2025-09-06 10:52:45] [ERROR] Twilio failed with HTTP code: 400
+[2025-09-15 20:09:18] [INFO] Original phone: 09362411357, Formatted: +63362411357
+[2025-09-15 20:09:21] [ERROR] Twilio failed with HTTP code: 400
+[2025-09-15 20:09:21] [INFO] Attempting to send SMS to: +63362411357
+[2025-09-15 20:09:21] [INFO] Message: Welcome cariaso mark! You have been successfully registered in our attendance system. Student ID: 231-0834-6. For any queries, contact the school office.
+[2025-09-15 20:09:24] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-09-15 20:09:24] [INFO] Backup notification created for +63362411357
+[2025-09-15 20:09:24] [INFO] SMS notification created for 09362411357: Welcome cariaso mark! You have been successfully registered in our attendance system. Student ID: 231-0834-6. For any queries, contact the school office.
+[2025-09-15 20:09:42] [INFO] Original phone: 09362411357, Formatted: +63362411357
+[2025-09-15 20:09:43] [ERROR] Twilio failed with HTTP code: 400
+[2025-09-15 20:09:43] [INFO] Attempting to send SMS to: +63362411357
+[2025-09-15 20:09:43] [INFO] Message: Good morning mark, cariaso nicolas! You have successfully checked IN at 20:09:42 on 2025-09-15. Have a great day!
+[2025-09-15 20:09:43] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-09-15 20:09:43] [INFO] Backup notification created for +63362411357
+[2025-09-15 20:09:43] [INFO] SMS notification created for 09362411357: Good morning mark, cariaso nicolas! You have successfully checked IN at 20:09:42 on 2025-09-15. Have a great day!
+[2025-09-15 20:09:54] [INFO] Original phone: 09362411357, Formatted: +63362411357
+[2025-09-15 20:09:56] [ERROR] Twilio failed with HTTP code: 400
+[2025-09-15 20:09:56] [INFO] Attempting to send SMS to: +63362411357
+[2025-09-15 20:09:56] [INFO] Message: Good afternoon mark, cariaso nicolas! You have successfully checked OUT at 20:09:54 on 2025-09-15. Stay safe!
+[2025-09-15 20:09:57] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-09-15 20:09:57] [INFO] Backup notification created for +63362411357
+[2025-09-15 20:09:57] [INFO] SMS notification created for 09362411357: Good afternoon mark, cariaso nicolas! You have successfully checked OUT at 20:09:54 on 2025-09-15. Stay safe!
+[2025-09-15 20:10:06] [INFO] Original phone: 09362411357, Formatted: +63362411357
+[2025-09-15 20:10:06] [ERROR] Twilio failed with HTTP code: 400
+[2025-09-15 20:10:06] [INFO] Attempting to send SMS to: +63362411357
+[2025-09-15 20:10:06] [INFO] Message: Good morning mark, cariaso nicolas! You have successfully checked IN at 20:10:06 on 2025-09-15. Have a great day!
+[2025-09-15 20:10:07] [ERROR] Textbelt failed: Unknown Textbelt error
+[2025-09-15 20:10:07] [INFO] Backup notification created for +63362411357
+[2025-09-15 20:10:07] [INFO] SMS notification created for 09362411357: Good morning mark, cariaso nicolas! You have successfully checked IN at 20:10:06 on 2025-09-15. Have a great day!
+[2025-09-15 20:10:12] [INFO] Original phone: 09362411357, Formatted: +63362411357
+[2025-09-15 20:10:13] [ERROR] Twilio failed with HTTP code: 400
+[2025-09-15 20:10:13] [INFO] Attempting to send SMS to: +63362411357
+[2025-09-15 20:10:13] [INFO] Message: Good afternoon mark, cariaso nicolas! You have successfully checked OUT at 20:10:12 on 2025-09-15. Stay safe!
+[2025-09-15 20:10:13] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-09-15 20:10:13] [INFO] Backup notification created for +63362411357
+[2025-09-15 20:10:13] [INFO] SMS notification created for 09362411357: Good afternoon mark, cariaso nicolas! You have successfully checked OUT at 20:10:12 on 2025-09-15. Stay safe!
+[2025-10-15 10:34:02] [INFO] Attempting to send SMS to: +63362411357
+[2025-10-15 10:34:02] [INFO] Message: Good morning mark, cariaso nicolas! You have successfully checked IN at 10:34:02 on 2025-10-15. Have a great day!
+[2025-10-15 10:34:05] [ERROR] Semaphore failed with HTTP code: 403, Response: Your account has not yet been approved for sending messages. Please either top-up your account or wait for your account to be approved. If your account has not been approved within 2 business days, please email rex@semaphore.co
+[2025-10-15 10:34:10] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-10-15 10:34:10] [INFO] Backup notification created for +63362411357
+[2025-10-15 10:34:10] [INFO] Original phone: 09362411357, Formatted: +63362411357
+[2025-10-15 10:34:12] [ERROR] Twilio failed with HTTP code: 400
+[2025-10-15 10:34:12] [INFO] SMS notification created for 09362411357: Good morning mark, cariaso nicolas! You have successfully checked IN at 10:34:02 on 2025-10-15. Have a great day!
+[2025-10-15 10:35:03] [INFO] Attempting to send SMS to: +63362411357
+[2025-10-15 10:35:03] [INFO] Message: Good afternoon mark, cariaso nicolas! You have successfully checked OUT at 10:35:03 on 2025-10-15. Stay safe!
+[2025-10-15 10:35:05] [ERROR] Semaphore failed with HTTP code: 403, Response: Your account has not yet been approved for sending messages. Please either top-up your account or wait for your account to be approved. If your account has not been approved within 2 business days, please email rex@semaphore.co
+[2025-10-15 10:35:06] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-10-15 10:35:06] [INFO] Backup notification created for +63362411357
+[2025-10-15 10:35:06] [INFO] Original phone: 09362411357, Formatted: +63362411357
+[2025-10-15 10:35:07] [ERROR] Twilio failed with HTTP code: 400
+[2025-10-15 10:35:07] [INFO] SMS notification created for 09362411357: Good afternoon mark, cariaso nicolas! You have successfully checked OUT at 10:35:03 on 2025-10-15. Stay safe!
+[2025-10-15 10:35:50] [INFO] Attempting to send SMS to: +63362411357
+[2025-10-15 10:35:50] [INFO] Message: Good morning mark, cariaso nicolas! You have successfully checked IN at 10:35:50 on 2025-10-15. Have a great day!
+[2025-10-15 10:35:51] [ERROR] Semaphore failed with HTTP code: 403, Response: Your account has not yet been approved for sending messages. Please either top-up your account or wait for your account to be approved. If your account has not been approved within 2 business days, please email rex@semaphore.co
+[2025-10-15 10:35:53] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-10-15 10:35:53] [INFO] Backup notification created for +63362411357
+[2025-10-15 10:35:53] [INFO] Original phone: 09362411357, Formatted: +63362411357
+[2025-10-15 10:35:55] [ERROR] Twilio failed with HTTP code: 400
+[2025-10-15 10:35:55] [INFO] SMS notification created for 09362411357: Good morning mark, cariaso nicolas! You have successfully checked IN at 10:35:50 on 2025-10-15. Have a great day!
+[2025-10-15 10:36:08] [INFO] Attempting to send SMS to: +63362411357
+[2025-10-15 10:36:08] [INFO] Message: Good afternoon mark, cariaso nicolas! You have successfully checked OUT at 10:36:08 on 2025-10-15. Stay safe!
+[2025-10-15 10:36:09] [ERROR] Semaphore failed with HTTP code: 403, Response: Your account has not yet been approved for sending messages. Please either top-up your account or wait for your account to be approved. If your account has not been approved within 2 business days, please email rex@semaphore.co
+[2025-10-15 10:36:10] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-10-15 10:36:10] [INFO] Backup notification created for +63362411357
+[2025-10-15 10:36:10] [INFO] Original phone: 09362411357, Formatted: +63362411357
+[2025-10-15 10:36:11] [ERROR] Twilio failed with HTTP code: 400
+[2025-10-15 10:36:11] [INFO] SMS notification created for 09362411357: Good afternoon mark, cariaso nicolas! You have successfully checked OUT at 10:36:08 on 2025-10-15. Stay safe!
+[2025-10-15 11:13:18] [INFO] Attempting to send SMS to: +63391391629
+[2025-10-15 11:13:18] [INFO] Message: Welcome delwin calica! You have been successfully registered in our attendance system. Student ID: 22112211222. For any queries, contact the school office.
+[2025-10-15 11:13:20] [INFO] SMS sent successfully via Semaphore to +63391391629
+[2025-10-15 11:13:30] [INFO] Attempting to send SMS to: +63391391629
+[2025-10-15 11:13:30] [INFO] Message: Good morning calica, delwin n! You have successfully checked IN at 11:13:30 on 2025-10-15. Have a great day!
+[2025-10-15 11:13:31] [INFO] SMS sent successfully via Semaphore to +63391391629
+[2025-10-15 11:15:58] [INFO] Attempting to send SMS to: +63391391629
+[2025-10-15 11:15:58] [INFO] Message: Good afternoon calica, delwin n! You have successfully checked OUT at 11:15:58 on 2025-10-15. Stay safe!
+[2025-10-15 11:15:59] [INFO] SMS sent successfully via Semaphore to +63391391629
+[2025-10-15 11:16:00] [INFO] Attempting to send SMS to: +63391391629
+[2025-10-15 11:16:00] [INFO] Message: Good morning calica, delwin n! You have successfully checked IN at 11:16:00 on 2025-10-15. Have a great day!
+[2025-10-15 11:16:00] [INFO] SMS sent successfully via Semaphore to +63391391629
+[2025-10-15 11:16:10] [INFO] Attempting to send SMS to: +63391391629
+[2025-10-15 11:16:10] [INFO] Message: Good afternoon calica, delwin n! You have successfully checked OUT at 11:16:10 on 2025-10-15. Stay safe!
+[2025-10-15 11:16:10] [INFO] SMS sent successfully via Semaphore to +63391391629
+[2025-10-15 05:25:20] [INFO] Attempting to send SMS to: +63123456789
+[2025-10-15 05:25:20] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, Semaphore SMS is working!
+[2025-10-15 05:25:21] [INFO] SMS sent successfully via Semaphore to +63123456789
+[2025-10-15 11:26:29] [INFO] Attempting to send SMS to: +63391391629
+[2025-10-15 11:26:29] [INFO] Message: Welcome delwin calica! You have been successfully registered in our attendance system. Student ID: 231099999. For any queries, contact the school office.
+[2025-10-15 11:26:31] [INFO] SMS sent successfully via Semaphore to +63391391629
+[2025-10-15 11:26:39] [INFO] Attempting to send SMS to: +63391391629
+[2025-10-15 11:26:39] [INFO] Message: Good morning calica, delwin n! You have successfully checked IN at 11:26:39 on 2025-10-15. Have a great day!
+[2025-10-15 11:26:42] [INFO] SMS sent successfully via Semaphore to +63391391629
+[2025-10-15 05:31:57] [INFO] Attempting to send SMS to: +63123456789
+[2025-10-15 05:31:57] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 05:31:58] [INFO] SMS sent successfully via Semaphore to +63123456789
+[2025-10-15 05:31:58] [INFO] Attempting to send SMS to: +63123456789
+[2025-10-15 05:31:58] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 05:31:58] [INFO] SMS sent successfully via Semaphore to +63123456789
+[2025-10-15 05:31:58] [INFO] Attempting to send SMS to: +639123456789
+[2025-10-15 05:31:58] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 05:31:59] [ERROR] Semaphore failed with HTTP code: 500, Response: [{"senderName":"The senderName supplied is not valid"}]
+[2025-10-15 05:32:01] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-10-15 05:32:01] [INFO] Backup notification created for +639123456789
+[2025-10-15 05:32:01] [INFO] Attempting to send SMS to: +639123456789
+[2025-10-15 05:32:01] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 05:32:01] [ERROR] Semaphore failed with HTTP code: 500, Response: [{"senderName":"The senderName supplied is not valid"}]
+[2025-10-15 05:32:03] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-10-15 05:32:03] [INFO] Backup notification created for +639123456789
+[2025-10-15 05:32:03] [INFO] Attempting to send SMS to: 9123456789
+[2025-10-15 05:32:03] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 05:32:03] [ERROR] Semaphore failed with HTTP code: 500, Response: [{"senderName":"The senderName supplied is not valid"}]
+[2025-10-15 05:32:05] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-10-15 05:32:05] [INFO] Backup notification created for 9123456789
+[2025-10-15 12:08:29] [INFO] Attempting to send SMS to: +63123456789
+[2025-10-15 12:08:29] [INFO] Message: Welcome John Doe! You have been successfully registered in our attendance system. Student ID: TEST001. For any queries, contact the school office.
+[2025-10-15 12:08:30] [INFO] SMS sent successfully via Semaphore to +63123456789
+[2025-10-15 12:08:51] [INFO] Attempting to send SMS to: +63123456789
+[2025-10-15 12:08:51] [INFO] Message: Welcome John Doe! You have been successfully registered in our attendance system. Student ID: TEST002. For any queries, contact the school office.
+[2025-10-15 12:09:01] [INFO] SMS sent successfully via Semaphore to +63123456789
+[2025-10-15 12:09:23] [INFO] Attempting to send SMS to: +63123456789
+[2025-10-15 12:09:23] [INFO] Message: Welcome John Doe! You have been successfully registered in our attendance system. Student ID: TEST004. For any queries, contact the school office.
+[2025-10-15 12:09:24] [INFO] SMS sent successfully via Semaphore to +63123456789
+[2025-10-15 12:10:55] [INFO] Attempting to send SMS to: +63362411357
+[2025-10-15 12:10:55] [INFO] Message: Welcome John Doe! You have been successfully registered in our attendance system. Student ID: TEST0011. For any queries, contact the school office.
+[2025-10-15 12:10:56] [INFO] SMS sent successfully via Semaphore to +63362411357
+[2025-10-15 12:12:24] [INFO] Attempting to send SMS to: +63362411357
+[2025-10-15 12:12:24] [INFO] Message: Good morning John Doe! You have successfully checked IN at 12:12:24 on 2025-10-15. Have a great day!
+[2025-10-15 12:12:26] [INFO] SMS sent successfully via Semaphore to +63362411357
+[2025-10-15 12:12:56] [INFO] Attempting to send SMS to: +63362411357
+[2025-10-15 12:12:56] [INFO] Message: Good morning John Doe! You have successfully checked IN at 12:12:56 on 2025-10-15. Have a great day!
+[2025-10-15 12:12:56] [INFO] SMS sent successfully via Semaphore to +63362411357
+[2025-10-15 06:13:17] [INFO] Attempting to send SMS to: +63123456789
+[2025-10-15 06:13:17] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 06:13:17] [INFO] SMS sent successfully via Semaphore to +63123456789
+[2025-10-15 06:13:17] [INFO] Attempting to send SMS to: +63123456789
+[2025-10-15 06:13:17] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 06:13:18] [INFO] SMS sent successfully via Semaphore to +63123456789
+[2025-10-15 06:13:18] [INFO] Attempting to send SMS to: +639123456789
+[2025-10-15 06:13:18] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 06:13:18] [ERROR] Semaphore failed with HTTP code: 500, Response: [{"senderName":"The senderName supplied is not valid"}]
+[2025-10-15 06:13:20] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-10-15 06:13:20] [INFO] Backup notification created for +639123456789
+[2025-10-15 06:13:20] [INFO] Attempting to send SMS to: +639123456789
+[2025-10-15 06:13:20] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 06:13:21] [ERROR] Semaphore failed with HTTP code: 500, Response: [{"senderName":"The senderName supplied is not valid"}]
+[2025-10-15 06:13:22] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-10-15 06:13:22] [INFO] Backup notification created for +639123456789
+[2025-10-15 06:13:22] [INFO] Attempting to send SMS to: 9123456789
+[2025-10-15 06:13:22] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 06:13:22] [ERROR] Semaphore failed with HTTP code: 500, Response: [{"senderName":"The senderName supplied is not valid"}]
+[2025-10-15 06:13:23] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-10-15 06:13:23] [INFO] Backup notification created for 9123456789
+[2025-10-15 06:13:28] [INFO] Attempting to send SMS to: +63123456789
+[2025-10-15 06:13:28] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 06:13:31] [INFO] SMS sent successfully via Semaphore to +63123456789
+[2025-10-15 12:13:31] [INFO] Attempting to send SMS to: +63123456789
+[2025-10-15 12:13:31] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 12:13:32] [INFO] SMS sent successfully via Semaphore to +63123456789
+[2025-10-15 12:13:32] [INFO] Attempting to send SMS to: +639123456789
+[2025-10-15 12:13:32] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 12:13:33] [ERROR] Semaphore failed with HTTP code: 500, Response: [{"senderName":"The senderName supplied is not valid"}]
+[2025-10-15 12:13:35] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-10-15 12:13:35] [INFO] Backup notification created for +639123456789
+[2025-10-15 12:13:35] [INFO] Attempting to send SMS to: +639123456789
+[2025-10-15 12:13:35] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 12:13:35] [ERROR] Semaphore failed with HTTP code: 500, Response: [{"senderName":"The senderName supplied is not valid"}]
+[2025-10-15 12:13:37] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-10-15 12:13:37] [INFO] Backup notification created for +639123456789
+[2025-10-15 12:13:37] [INFO] Attempting to send SMS to: 9123456789
+[2025-10-15 12:13:37] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 12:13:37] [ERROR] Semaphore failed with HTTP code: 500, Response: [{"senderName":"The senderName supplied is not valid"}]
+[2025-10-15 06:13:37] [INFO] Attempting to send SMS to: +63362411357
+[2025-10-15 06:13:37] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 06:13:38] [INFO] SMS sent successfully via Semaphore to +63362411357
+[2025-10-15 12:13:38] [INFO] Attempting to send SMS to: +63123456789
+[2025-10-15 12:13:38] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 12:13:39] [INFO] SMS sent successfully via Semaphore to +63123456789
+[2025-10-15 12:13:39] [INFO] Attempting to send SMS to: +639123456789
+[2025-10-15 12:13:39] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 12:13:39] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-10-15 12:13:39] [INFO] Backup notification created for 9123456789
+[2025-10-15 12:13:39] [ERROR] Semaphore failed with HTTP code: 500, Response: [{"senderName":"The senderName supplied is not valid"}]
+[2025-10-15 12:13:40] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-10-15 12:13:40] [INFO] Backup notification created for +639123456789
+[2025-10-15 12:13:40] [INFO] Attempting to send SMS to: +639123456789
+[2025-10-15 12:13:40] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 12:13:41] [ERROR] Semaphore failed with HTTP code: 500, Response: [{"senderName":"The senderName supplied is not valid"}]
+[2025-10-15 12:13:42] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-10-15 12:13:42] [INFO] Backup notification created for +639123456789
+[2025-10-15 12:13:42] [INFO] Attempting to send SMS to: 9123456789
+[2025-10-15 12:13:42] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 12:13:43] [ERROR] Semaphore failed with HTTP code: 500, Response: [{"senderName":"The senderName supplied is not valid"}]
+[2025-10-15 12:13:44] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-10-15 12:13:44] [INFO] Backup notification created for 9123456789
+[2025-10-15 12:14:41] [INFO] Attempting to send SMS to: +63362411357
+[2025-10-15 12:14:41] [INFO] Message: Welcome John Doe! You have been successfully registered in our attendance system. Student ID: TEST001. For any queries, contact the school office.
+[2025-10-15 12:14:42] [INFO] SMS sent successfully via Semaphore to +63362411357
+[2025-10-15 06:15:00] [INFO] Attempting to send SMS to: +63123456789
+[2025-10-15 06:15:00] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 06:15:00] [INFO] SMS sent successfully via Semaphore to +63123456789
+[2025-10-15 06:15:00] [INFO] Attempting to send SMS to: +63123456789
+[2025-10-15 06:15:00] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 06:15:00] [INFO] SMS sent successfully via Semaphore to +63123456789
+[2025-10-15 06:15:00] [INFO] Attempting to send SMS to: +639123456789
+[2025-10-15 06:15:00] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 06:15:01] [ERROR] Semaphore failed with HTTP code: 500, Response: [{"senderName":"The senderName supplied is not valid"}]
+[2025-10-15 06:15:02] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-10-15 06:15:02] [INFO] Backup notification created for +639123456789
+[2025-10-15 06:15:02] [INFO] Attempting to send SMS to: +639123456789
+[2025-10-15 06:15:02] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 06:15:03] [ERROR] Semaphore failed with HTTP code: 500, Response: [{"senderName":"The senderName supplied is not valid"}]
+[2025-10-15 06:15:04] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-10-15 06:15:04] [INFO] Backup notification created for +639123456789
+[2025-10-15 06:15:04] [INFO] Attempting to send SMS to: 9123456789
+[2025-10-15 06:15:04] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 06:15:06] [ERROR] Semaphore failed with HTTP code: 500, Response: [{"senderName":"The senderName supplied is not valid"}]
+[2025-10-15 06:15:07] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-10-15 06:15:07] [INFO] Backup notification created for 9123456789
+[2025-10-15 06:15:25] [INFO] Attempting to send SMS to: +63362411357
+[2025-10-15 06:15:25] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 06:15:25] [INFO] SMS sent successfully via Semaphore to +63362411357
+[2025-10-15 12:15:25] [INFO] Attempting to send SMS to: +63123456789
+[2025-10-15 12:15:25] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 12:15:27] [INFO] SMS sent successfully via Semaphore to +63123456789
+[2025-10-15 12:15:27] [INFO] Attempting to send SMS to: +639123456789
+[2025-10-15 12:15:27] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 12:15:27] [ERROR] Semaphore failed with HTTP code: 500, Response: [{"senderName":"The senderName supplied is not valid"}]
+[2025-10-15 06:15:28] [INFO] Attempting to send SMS to: +63362411357
+[2025-10-15 06:15:28] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 06:15:28] [INFO] SMS sent successfully via Semaphore to +63362411357
+[2025-10-15 12:15:28] [INFO] Attempting to send SMS to: +63123456789
+[2025-10-15 12:15:28] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 12:15:28] [INFO] SMS sent successfully via Semaphore to +63123456789
+[2025-10-15 12:15:28] [INFO] Attempting to send SMS to: +639123456789
+[2025-10-15 12:15:28] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 12:15:29] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-10-15 12:15:29] [INFO] Backup notification created for +639123456789
+[2025-10-15 12:15:29] [INFO] Attempting to send SMS to: +639123456789
+[2025-10-15 12:15:29] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 12:15:29] [ERROR] Semaphore failed with HTTP code: 500, Response: [{"senderName":"The senderName supplied is not valid"}]
+[2025-10-15 12:15:29] [ERROR] Semaphore failed with HTTP code: 500, Response: [{"senderName":"The senderName supplied is not valid"}]
+[2025-10-15 12:15:30] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-10-15 12:15:30] [INFO] Backup notification created for +639123456789
+[2025-10-15 12:15:30] [INFO] Attempting to send SMS to: +639123456789
+[2025-10-15 12:15:30] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 12:15:30] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-10-15 12:15:30] [INFO] Backup notification created for +639123456789
+[2025-10-15 12:15:30] [INFO] Attempting to send SMS to: 9123456789
+[2025-10-15 12:15:30] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 12:15:30] [ERROR] Semaphore failed with HTTP code: 500, Response: [{"senderName":"The senderName supplied is not valid"}]
+[2025-10-15 12:15:31] [ERROR] Semaphore failed with HTTP code: 500, Response: [{"senderName":"The senderName supplied is not valid"}]
+[2025-10-15 12:15:32] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-10-15 12:15:32] [INFO] Backup notification created for +639123456789
+[2025-10-15 12:15:32] [INFO] Attempting to send SMS to: 9123456789
+[2025-10-15 12:15:32] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 12:15:32] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-10-15 12:15:32] [INFO] Backup notification created for 9123456789
+[2025-10-15 12:15:32] [ERROR] Semaphore failed with HTTP code: 500, Response: [{"senderName":"The senderName supplied is not valid"}]
+[2025-10-15 12:15:33] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-10-15 12:15:33] [INFO] Backup notification created for 9123456789
+[2025-10-15 06:15:50] [INFO] Attempting to send SMS to: +63362411357
+[2025-10-15 06:15:50] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 06:15:51] [INFO] SMS sent successfully via Semaphore to +63362411357
+[2025-10-15 12:15:51] [INFO] Attempting to send SMS to: +63123456789
+[2025-10-15 12:15:51] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 12:15:51] [INFO] SMS sent successfully via Semaphore to +63123456789
+[2025-10-15 12:15:51] [INFO] Attempting to send SMS to: +639123456789
+[2025-10-15 12:15:51] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 12:15:52] [ERROR] Semaphore failed with HTTP code: 500, Response: [{"senderName":"The senderName supplied is not valid"}]
+[2025-10-15 12:15:54] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-10-15 12:15:54] [INFO] Backup notification created for +639123456789
+[2025-10-15 12:15:54] [INFO] Attempting to send SMS to: +639123456789
+[2025-10-15 12:15:54] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 12:15:54] [ERROR] Semaphore failed with HTTP code: 500, Response: [{"senderName":"The senderName supplied is not valid"}]
+[2025-10-15 12:15:55] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-10-15 12:15:55] [INFO] Backup notification created for +639123456789
+[2025-10-15 12:15:55] [INFO] Attempting to send SMS to: 9123456789
+[2025-10-15 12:15:55] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 12:15:56] [ERROR] Semaphore failed with HTTP code: 500, Response: [{"senderName":"The senderName supplied is not valid"}]
+[2025-10-15 12:15:58] [ERROR] Textbelt failed: Sorry, free SMS are disabled for this country due to abuse.
+[2025-10-15 12:15:58] [INFO] Backup notification created for 9123456789
+[2025-10-15 12:18:52] [INFO] Attempting to send SMS to: +63362411357
+[2025-10-15 12:18:52] [INFO] Message: Welcome delwin calica! You have been successfully registered in our attendance system. Student ID: 22112211222. For any queries, contact the school office.
+[2025-10-15 12:18:54] [INFO] SMS sent successfully via Semaphore to +63362411357
+[2025-10-15 12:19:09] [INFO] Attempting to send SMS to: +63362411357
+[2025-10-15 12:19:09] [INFO] Message: Good morning calica, delwin n! You have successfully checked IN at 12:19:09 on 2025-10-15. Have a great day!
+[2025-10-15 12:19:10] [INFO] SMS sent successfully via Semaphore to +63362411357
+[2025-10-15 07:30:44] [INFO] Attempting to send SMS to: +63362411357
+[2025-10-15 07:30:44] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 07:30:44] [ERROR] Semaphore API key is not configured
+[2025-10-15 07:30:44] [INFO] Attempting to send SMS to: +63362411357
+[2025-10-15 07:30:44] [INFO] Message: Welcome Test Student! You have been successfully registered in our attendance system. Student ID: TEST001. For any queries, contact the school office.
+[2025-10-15 07:30:44] [ERROR] Semaphore API key is not configured
+[2025-10-15 07:30:44] [INFO] Attempting to send SMS to: +63362411357
+[2025-10-15 07:30:44] [INFO] Message: Good morning Test Student! You have successfully checked IN at 07:30:44 on 2025-10-15. Have a great day!
+[2025-10-15 07:30:44] [ERROR] Semaphore API key is not configured
+[2025-10-15 07:33:52] [INFO] Attempting to send SMS to: +63362411357
+[2025-10-15 07:33:52] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 07:33:52] [ERROR] Semaphore API key is not configured
+[2025-10-15 07:34:41] [INFO] Attempting to send SMS to: +63362411357
+[2025-10-15 07:34:41] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 07:34:41] [ERROR] Semaphore API key is not configured
+[2025-10-15 07:34:55] [INFO] Attempting to send SMS to: +63362411357
+[2025-10-15 07:34:55] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 07:34:55] [ERROR] Semaphore API key is not configured
+[2025-10-15 08:13:44] [INFO] Attempting to send SMS to: +63362411357
+[2025-10-15 08:13:44] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 08:13:46] [INFO] SMS sent successfully via Semaphore to +63362411357
+[2025-10-15 08:13:46] [INFO] Attempting to send SMS to: +63362411357
+[2025-10-15 08:13:46] [INFO] Message: Welcome Test Student! You have been successfully registered in our attendance system. Student ID: TEST001. For any queries, contact the school office.
+[2025-10-15 08:13:46] [INFO] SMS sent successfully via Semaphore to +63362411357
+[2025-10-15 08:13:46] [INFO] Attempting to send SMS to: +63362411357
+[2025-10-15 08:13:46] [INFO] Message: Good morning Test Student! You have successfully checked IN at 08:13:46 on 2025-10-15. Have a great day!
+[2025-10-15 08:13:46] [INFO] SMS sent successfully via Semaphore to +63362411357
+[2025-10-15 08:18:43] [INFO] Attempting to send SMS to: +63362411357
+[2025-10-15 08:18:43] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 08:18:44] [INFO] SMS sent successfully via Semaphore to +63362411357
+[2025-10-15 08:18:44] [INFO] Attempting to send SMS to: +63362411357
+[2025-10-15 08:18:44] [INFO] Message: Welcome Test Student! You have been successfully registered in our attendance system. Student ID: TEST001. For any queries, contact the school office.
+[2025-10-15 08:18:44] [INFO] SMS sent successfully via Semaphore to +63362411357
+[2025-10-15 08:18:44] [INFO] Attempting to send SMS to: +63362411357
+[2025-10-15 08:18:44] [INFO] Message: Good morning Test Student! You have successfully checked IN at 08:18:44 on 2025-10-15. Have a great day!
+[2025-10-15 08:18:44] [INFO] SMS sent successfully via Semaphore to +63362411357
+[2025-10-15 08:18:56] [INFO] Attempting to send SMS to: +63362411357
+[2025-10-15 08:18:56] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 08:18:56] [INFO] SMS sent successfully via Semaphore to +63362411357
+[2025-10-15 08:18:56] [INFO] Attempting to send SMS to: +63362411357
+[2025-10-15 08:18:56] [INFO] Message: Welcome Test Student! You have been successfully registered in our attendance system. Student ID: TEST001. For any queries, contact the school office.
+[2025-10-15 08:18:56] [INFO] SMS sent successfully via Semaphore to +63362411357
+[2025-10-15 08:18:56] [INFO] Attempting to send SMS to: +63362411357
+[2025-10-15 08:18:56] [INFO] Message: Good morning Test Student! You have successfully checked IN at 08:18:56 on 2025-10-15. Have a great day!
+[2025-10-15 08:18:56] [INFO] SMS sent successfully via Semaphore to +63362411357
+[2025-10-15 08:24:12] [INFO] Attempting to send SMS to: +63362411357
+[2025-10-15 08:24:12] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 08:24:12] [INFO] SMS sent successfully via Semaphore to +63362411357
+[2025-10-15 08:39:06] [INFO] Attempting to send SMS to: 093
+[2025-10-15 08:39:06] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 08:39:06] [INFO] SMS sent successfully via Semaphore to 093
+[2025-10-15 08:39:15] [INFO] Attempting to send SMS to: +63362411357
+[2025-10-15 08:39:15] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 08:39:16] [INFO] SMS sent successfully via Semaphore to +63362411357
+[2025-10-15 08:51:12] [INFO] Attempting to send SMS to: +63391391629
+[2025-10-15 08:51:12] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 08:51:12] [INFO] SMS sent successfully via Semaphore to +63391391629
+[2025-10-15 08:51:31] [INFO] Attempting to send SMS to: +63391391629
+[2025-10-15 08:51:31] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 08:51:31] [INFO] SMS sent successfully via Semaphore to +63391391629
+[2025-10-15 08:51:38] [INFO] Attempting to send SMS to: +63391391629
+[2025-10-15 08:51:38] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 08:51:39] [INFO] SMS sent successfully via Semaphore to +63391391629
+[2025-10-15 09:22:41] [INFO] Attempting to send SMS to: +63391391629
+[2025-10-15 09:22:41] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 09:22:42] [INFO] SMS sent successfully via Semaphore to +63391391629
+[2025-10-15 09:24:35] [INFO] Attempting to send SMS to: +63391391629
+[2025-10-15 09:24:35] [INFO] Message: Test SMS from RFID Attendance System. If you receive this, SMS notifications are working correctly!
+[2025-10-15 09:24:35] [INFO] SMS sent successfully via Semaphore to +63391391629

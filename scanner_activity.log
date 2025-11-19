@@ -1,0 +1,6 @@
+[2025-09-06 12:02:54] Starting scanner: auto
+[2025-09-06 12:02:54] Starting auto scanner detection
+[2025-09-06 12:02:54] Starting scanner: serial
+[2025-09-06 12:02:54] Starting serial scanner on COM3
+[2025-09-06 12:02:54] Serial scanner started successfully
+[2025-09-06 12:02:55] Auto-detected scanner type: serial

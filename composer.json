@@ -1,0 +1,14 @@
+{
+    "name": "rfid-attendance/ams",
+    "description": "RFID Attendance Monitoring with Firebase integration",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "kreait/firebase-php": "^5.26"
+    },
+    "autoload": {
+        "psr-4": {
+            "": ""
+        }
+    }
+}

@@ -1,0 +1,11 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "students": { ".read": false, ".write": false },
+    "attendance": { ".read": false, ".write": false },
+    "attendanceEvents": { ".read": false, ".write": false }
+  }
+}
+
+
